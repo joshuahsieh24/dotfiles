@@ -11,6 +11,7 @@ FILES=(
   ".tmux.conf"
   ".config/kitty/kitty.conf"
   ".config/starship.toml"
+  ".config/sesh/sesh.toml"
 )
 
 for f in "${FILES[@]}"; do

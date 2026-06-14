@@ -1,0 +1,20 @@
+# sesh — smart tmux session manager
+# `sesh list` shows: configured sessions below + live tmux sessions + zoxide dirs
+# Pick one with the tmux popup (prefix + T) to jump or create instantly.
+
+[default_session]
+startup_command = "ls"
+
+[[session]]
+name = "lunon-platform ⚡"
+path = "~/projects/lunon-platform"
+startup_command = "ls"
+
+[[session]]
+name = "dotfiles "
+path = "~/dotfiles"
+startup_command = "git status -s"
+
+[[session]]
+name = "projects "
+path = "~/projects"
